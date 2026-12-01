@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Swing Screener - 2026-11-30</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1b1f24;--mut:#5b6572;--line:#dfe3e8;--acc:#1f6feb;--good:#1a7f37;--warn:#9a6700;--bad:#cf222e;--badbg:#ffebe9;--warnbg:#fff8c5;--goodbg:#dafbe1}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--line:#30363d;--acc:#58a6ff;--good:#3fb950;--warn:#d29922;--bad:#f85149;--badbg:#3d1418;--warnbg:#3a2d0a;--goodbg:#10301b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px}
+h1{font-size:1.3rem;margin:.2rem 0 .6rem}h2{font-size:1.1rem;margin:1.6rem 0 .5rem}h3{margin:0;font-size:1.15rem}
+.banner{border-radius:8px;padding:10px 12px;margin:8px 0;border:1px solid var(--line);background:var(--card)}
+.banner.Favorable{background:var(--goodbg);border-color:var(--good)}.banner.Caution{background:var(--warnbg);border-color:var(--warn)}.banner.Unfavorable{background:var(--badbg);border-color:var(--bad)}
+.note{background:var(--warnbg);border:1px solid var(--warn);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}
+.head{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;justify-content:space-between}
+.co{color:var(--mut);font-size:.9rem}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:.78rem;color:var(--mut);margin:2px 4px 2px 0}
+.chip.pass,.chip.pass_partial{color:var(--good);border-color:var(--good)}.chip.fail{color:var(--bad);border-color:var(--bad)}.chip.unknown{color:var(--warn);border-color:var(--warn)}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
+.lv{background:var(--bg);border-radius:8px;padding:6px 8px}.lv b{display:block;font-size:1.05rem}.lv span{color:var(--mut);font-size:.78rem;text-transform:uppercase}
+dl{margin:6px 0;display:grid;grid-template-columns:max-content 1fr;gap:3px 12px}dt{color:var(--mut)}dd{margin:0}
+.warn{color:var(--warn);font-weight:600}
+.flags{background:var(--badbg);border:1px solid var(--bad);border-radius:8px;padding:6px 12px;margin:8px 0}.flags b{color:var(--bad)}
+ul{margin:.3rem 0;padding-left:1.2rem}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--mut);font-weight:600}
+td.wrap{white-space:normal}
+.src{font-size:.78rem;color:var(--mut);word-break:break-all}
+footer{color:var(--mut);font-size:.82rem;margin:2rem 0 1rem;border-top:1px solid var(--line);padding-top:10px}
+</style>
+</head>
+<body>
+<main>
+<h1>Swing Screener - 2026-11-30</h1>
+<div class="banner Caution"><b>Market regime: Caution</b><br>SPY $732.92 is below its 200-day average ($733.60); 52% of the universe is above its 50-day average.</div>
+
+<h2>New recommendations (5)</h2>
+<article class="card">
+<div class="head"><h3>#1 CAKE <span class="co">Cheesecake Factory Incorporated (The) Common Stock</span></h3><span class="chip pass">guardrail: pass</span></div>
+<div><span class="chip">momentum pullback</span><span class="chip">Consumer Discretionary / Restaurants</span></div>
+<p>Relative-strength leader (RS percentile 97) pulled back 2.9 ATR to the 20-day SMA on 93% of average volume, then closed above the prior day&#39;s high.</p>
+<div class="levels">
+<div class="lv"><span>Entry (buy-stop)</span><b>$112.32</b></div>
+<div class="lv"><span>Stop</span><b>$106.86</b>-4.9%</div>
+<div class="lv"><span>Target (2.0R)</span><b>$123.23</b>+9.7%</div>
+</div>
+<dl>
+<dt>Time stop</dt><dd>close of trading day 20 after entry</dd>
+<dt>Valid until</dt><dd>2026-12-07</dd>
+<dt>EV/FCF</dt><dd>80th percentile vs sector (EV/FCF 37.3)</dd><dt>momentum pullback record</dt><dd>99 closed - win rate 30%, avg -0.35R, expectancy -0.35R</dd>
+</dl>
+<p><b>Summary.</b> 8-K filed 2026-11-10: Keith T. Carango, President of The Cheesecake Factory Bakery Incorporated, notified the company on Nov 5, 2026 of his decision to retire; he will continue in the role into Q1 2027 to assist the transition. Headlines mention a Nov 18 all-time high, an insider sale by a director, and the Stephens investor conference.</p>
+<div class="flags"><b>&#9873; Red flags</b><ul><li>Retirement of bakery subsidiary president Keith T. Carango, effective after transition into Q1 2027 (8-K 0001104659-26-125244)</li></ul></div><div class="src">Sources: 0001104659-26-125244 · https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2tDb3N0YVpPZVpjOWduSEhKQjdUQXpMYnNRTWtXOTE3SXkzSW1KaWVZbkJJTnVvN0VpQXFrZDVXMGFFdXRCcDFEQTc5RUtwMG1oclpQa0ZzamtxMmNjbmV5MW5BbHZHUllkWlRmajB1M2t0ekU4YTF4M2JkOEx6SktQTWlHejdqRjVjZ0pmM3N3bnprdUx0X2pKMW8xbHhCbDd2c0k5SDhaR2hBQk96SUxn?oc=5</div></article>
+<article class="card">
+<div class="head"><h3>#2 OSW <span class="co">OneSpaWorld Holdings Limited Common Shares</span></h3><span class="chip pass">guardrail: pass</span></div>
+<div><span class="chip">momentum pullback</span><span class="chip">Consumer Discretionary / Hotels/Resorts</span></div>
+<p>Relative-strength leader (RS percentile 84) pulled back 3.0 ATR to the 20-day SMA on 73% of average volume, then closed above the prior day&#39;s high.</p>
+<div class="levels">
+<div class="lv"><span>Entry (buy-stop)</span><b>$32.43</b></div>
+<div class="lv"><span>Stop</span><b>$30.01</b>-7.5%</div>
+<div class="lv"><span>Target (2.0R)</span><b>$37.28</b>+14.9%</div>
+</div>
+<dl>
+<dt>Time stop</dt><dd>close of trading day 20 after entry</dd>
+<dt>Valid until</dt><dd>2026-12-07</dd>
+<dt>EV/FCF</dt><dd>85th percentile vs sector (EV/FCF 46.0)</dd><dt>momentum pullback record</dt><dd>99 closed - win rate 30%, avg -0.35R, expectancy -0.35R</dd>
+</dl>
+<p><b>Summary.</b> No filings in the input window. Headlines include a MarketBeat report that the CFO sold shares (Nov 16) and a stock rating lowered by Wall Street Zen (Nov 29).</p>
+<div class="flags"><b>&#9873; Red flags</b><ul><li>Headline: CFO sold shares of stock (MarketBeat, 2026-11-16)</li></ul></div><div class="src">Sources: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1NBZ3Z4MXR1TkxVTDNEdWY2UDAzNVJrNTlISXVzd2dIaENrd0Z1RUdkRExWNmsyNko2M1E3SlViY0tBWGlyWmFNRzdIYnI5R3lDUE1NYng4eHZaNVptN3VxSnRET3k4aG9SSW52blQxZGd4NmpmM2Uycm9pQjgtLVhtSmMwdE1LSXAwX0V0MEppd0lBbUtra2VXMG54bDZMRS05TWhIRG1FUUphTHFSelFCMkJSTEpo?oc=5 · https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmJ4QnJyU1I5T2x4OHc2bGJaX1EzUjZTNzEwMDBwdXdSdlY1aVVkWFJia19DbG5yanZySk0zSnVmbWI5Y19Sek1MbXBQQllWa1ZCUFQ1ajhYcEFpeGIwdjRBLWlZM3VtR184QmRaYUFGVi1nWnVudXJCTVJRbTN0RTVtNExNSG9qRzFjaVhWb09pT2EzYWFZbTBDNXE2bE5SX1R6NkNFdnY5UGMtU3dSZDdSVk80THlHcTdGd21lbTdIUQ?oc=5</div></article>
+<article class="card">
+<div class="head"><h3>#3 ULTA <span class="co">Ulta Beauty Inc. Common Stock</span></h3><span class="chip pass">guardrail: pass</span></div>
+<div><span class="chip">momentum pullback</span><span class="chip">Consumer Discretionary / Other Specialty Stores</span></div>
+<p>Relative-strength leader (RS percentile 86) pulled back 3.5 ATR to the 20-day SMA on 92% of average volume, then closed above the prior day&#39;s high.</p>
+<div class="levels">
+<div class="lv"><span>Entry (buy-stop)</span><b>$655.51</b></div>
+<div class="lv"><span>Stop</span><b>$611.55</b>-6.7%</div>
+<div class="lv"><span>Target (2.0R)</span><b>$743.43</b>+13.4%</div>
+</div>
+<dl>
+<dt>Time stop</dt><dd>close of trading day 20 after entry</dd>
+<dt>Valid until</dt><dd>2026-12-07</dd>
+<dt>Earnings</dt><dd>2026-12-03 <span class="warn">&#9888; Earnings fall inside the ~25-trading-day holding window</span></dd><dt>momentum pullback record</dt><dd>99 closed - win rate 30%, avg -0.35R, expectancy -0.35R</dd>
+</dl>
+<p><b>Summary.</b> No 8-K filings in the input window. Headlines say Ulta Beauty is scheduled to report quarterly results after market close on December 3. Multiple analyst firms are reported to have raised price targets ahead of earnings. A Yahoo Finance headline refers to guidance lifted following Q2 results.</p>
+<div><b>Recent positives</b><ul><li>Headline: Ulta Beauty lifted guidance following Q2 results (Yahoo Finance, 2026-11-26)</li><li>Headlines: analysts at Piper Sandler, JP Morgan, TD Cowen and Oppenheimer raised price targets (2026-11-24 to 2026-11-30)</li></ul></div><div><b>Upcoming catalysts</b><ul><li>Q3 earnings report (post-market) (2026-12-03)</li></ul></div><div class="src">Sources: https://news.google.com/rss/articles/CBMioAFBVV95cUxQdFN5VmhHVlhocWpaWm9OR0NpMjZsQVFqMk1hZGFLQmczMk43UEdkcmlpMGVzMVlCTnNNWkJaczhxaF9YSlI2MnMtekVDaFJjOTJrMUMzU3pqMG05NjdHNjZpTHZ0Qnl0OWlsT1RrVVpwVm1lb0JvakVyVjN6UVFsVi1LVGREM3ZoMmp3SkE0OWRpT2Z2UlZ2UlRIVnpQRS01?oc=5 · https://news.google.com/rss/articles/CBMisAFBVV95cUxOM1F0aTJPeERmS2lZcEc1UzFHWjMxbmplS2RzYXpjVi0xTDBmR3hXZTU1eXZUUzktb3VpZHlkNXR4N0puZWs0V3BhWUxsZXpjRXdURzBhMTVzcWF4UDR0bENvZVM0d3Etc1M0Y1BaXzlxY0pqZ3hBRjNYWDVmdTRfTFAxOHFxZjUxeVJXWG00ZlBoWnJuVVJJd2ticDhoM19TQ295LW0zZXJMRUF6dzlibQ?oc=5 · https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDBldk84ZXBZdmduYTZBZW1SdG9yYmVFN1lGbm1LR05QUHRhX2xuNDBidUFOTGFpcnZKcnBNNGsxWi1SX0hWU1BjNVRXS3g5YWl0ZUVhZVR4QS1yZWQtdWVKc3lOcmV6X015VmNCNVZMN2p6YTlwcXFkTjRhVGxfVktkY25tLUhCaHVuelQtUENvVHNkQXZZN2ctS1Y?oc=5</div></article>
+<article class="card">
+<div class="head"><h3>#4 CRBG <span class="co">Corebridge Financial Inc. Common Stock</span></h3><span class="chip pass_partial">guardrail: Pass (partial)</span></div>
+<div><span class="chip">momentum pullback</span><span class="chip">Financials / Life Insurance</span></div>
+<p>Relative-strength leader (RS percentile 88) pulled back 3.9 ATR to the 20-day SMA on 90% of average volume, then closed above the prior day&#39;s high.</p>
+<div class="levels">
+<div class="lv"><span>Entry (buy-stop)</span><b>$36.06</b></div>
+<div class="lv"><span>Stop</span><b>$32.32</b>-10.4%</div>
+<div class="lv"><span>Target (2.0R)</span><b>$43.54</b>+20.7%</div>
+</div>
+<dl>
+<dt>Time stop</dt><dd>close of trading day 20 after entry</dd>
+<dt>Valid until</dt><dd>2026-12-07</dd>
+<dt>Guardrail</dt><dd>not evaluated: TTM operating income / free cash flow unavailable</dd><dt>Insider buys</dt><dd>NIPPON LIFE INSURANCE CO bought $279K (filed 2026-11-05); NIPPON LIFE INSURANCE CO bought $12.6M (filed 2026-11-05); NIPPON LIFE INSURANCE CO bought $6.7M (filed 2026-11-04); NIPPON LIFE INSURANCE CO bought $7.8M (filed 2026-11-03); NIPPON LIFE INSURANCE CO bought $134K (filed 2026-11-03); NIPPON LIFE INSURANCE CO bought $8.8M (filed 2026-11-02)</dd><dt>momentum pullback record</dt><dd>99 closed - win rate 30%, avg -0.35R, expectancy -0.35R</dd>
+</dl>
+<p><b>Summary.</b> No 8-K text in the input. Headlines from Nov 25 report Corebridge Financial will merge with Equitable in an all-stock deal, and a Nov 30 headline cites $500M run-rate synergies and buyback plans. Board of 14 directors for the combined company was named Nov 17-19. Form 144 filing reported Nov 29.</p>
+<div class="flags"><b>&#9873; Red flags</b><ul><li>Pending all-stock merger with Equitable (Stock Titan headlines, 2026-11-25)</li><li>Form 144 filing for Corebridge Financial reported (Investing.com, 2026-11-29)</li></ul></div><div><b>Recent positives</b><ul><li>Headline: Corebridge details $500M run-rate synergies and buyback plans (Stock Titan, 2026-11-30)</li></ul></div><div><b>Upcoming catalysts</b><ul><li>Merger with Equitable (all-stock) expected to complete; timing per headline &#39;by 2026&#39;</li></ul></div><div class="src">Sources: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMDBNbHhfWUpNcl9rdXlNc2R5WEdBYnc0RGdGY3pmV2dTbDF5UHh2eTVvbjcwZ2JvOTdKTGY1RFQ1bE9OWlpOMW9XZzJjbkpZdWZvOWsyc21RMnBzTzNvc0FVOTMtOUMxbDlKTWd3TnpRbDlobUhVRFRtMGVnSVJxYm03RXJCS0Jjd0thRm9SX1Q1a044aUVOTVhDNF9lTW90ZWpDREdNUFpucUxGbUJERW1vSmlGS2htelUtNGF5LWg1ZzQ?oc=5 · https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNG96Q3JwMkV6azctNmQyTkhDU05SQXE4SDZsOTNjN0NmVWttOHVXSlJ3ZHJoVEhjV0ViTFRxRlVUcWJ0SjVyT2tvcFVwOXc1SENWck5lV3FvZk5UZ1RqOUFnNWVhUjUzQTdtNmpwN3c4Nld4OXBiTG1PZ2VJMzRITjZWY0xaRktKSmpHTFltbDVLV0FlMnJuU1lfdXBQaWVObDJIclpTU1JtNTFFREtMRzZOYjhraXdtTWNFOXdqNzR6a3M?oc=5 · https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcTBBajMwenNMOUxtNXJDNDE0YUZrU2lMX0xCYlpIMUV4Zng1Z210MmlkOEhDLTVSTUt6b1JJOWtDUE0wenVkblM1UnEzdzd1SmVFN3lQTDVYRG50Mm5WS1ZBd2ZCTGFIMjdzb25WUDVvZmIzdUw4M0Q5dkkwN1Z2Wmp2UTZIbWR3QlpGNllwbldwZDlmOEFvZTlONG96TzBnQUY1RXpwSk5tQQ?oc=5</div></article>
+<article class="card">
+<div class="head"><h3>#5 IBTA <span class="co">Ibotta Inc. Class A Common Stock</span></h3><span class="chip pass">guardrail: pass</span></div>
+<div><span class="chip">momentum pullback</span><span class="chip">Consumer Discretionary / Advertising</span></div>
+<p>Relative-strength leader (RS percentile 90) pulled back 5.6 ATR to the 20-day SMA on 87% of average volume, then closed above the prior day&#39;s high.</p>
+<div class="levels">
+<div class="lv"><span>Entry (buy-stop)</span><b>$58.76</b></div>
+<div class="lv"><span>Stop</span><b>$52.36</b>-10.9%</div>
+<div class="lv"><span>Target (2.0R)</span><b>$71.56</b>+21.8%</div>
+</div>
+<dl>
+<dt>Time stop</dt><dd>close of trading day 20 after entry</dd>
+<dt>Valid until</dt><dd>2026-12-07</dd>
+<dt>momentum pullback record</dt><dd>99 closed - win rate 30%, avg -0.35R, expectancy -0.35R</dd>
+</dl>
+<p><b>Summary.</b> 8-K filed 2026-11-17: board appointed Kamelia Aryafar as Class II director effective Nov 15, 2026 (term to 2029 annual meeting, Compensation Committee); director Larry W. Sonsini resigned with no stated disagreement. Headlines: CEO, revenue chief and CFO to speak at three December investor conferences; Festival Foods joined the Ibotta Performance Network; a director&#39;s fund sold stock.</p>
+<div class="flags"><b>&#9873; Red flags</b><ul><li>Director Larry W. Sonsini resigned from the board Nov 15, 2026; company not aware of any disagreement (8-K 0001628280-26-074500)</li><li>Headline: director-affiliated Founders Fund sold stock (Investing.com, 2026-11-20)</li></ul></div><div><b>Recent positives</b><ul><li>New board member Kamelia Aryafar appointed (8-K 0001628280-26-074500)</li><li>Festival Foods joined the Ibotta Performance Network (Business Wire, 2026-11-19)</li></ul></div><div><b>Upcoming catalysts</b><ul><li>CEO, revenue chief and CFO speak at three December webcast investor conferences</li></ul></div><div class="src">Sources: 0001628280-26-074500 · https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YWk5Cc1laUUpFWUV0QmM3WE8zYmplWWdZUnhmMTluTGlfbmdReVpfcVdVMmFLN3huTE9tc0ZNMHpTdFpIa29qOGFyd3FnWFZpYjVka1NjYUVQYVNZZkE4MA?oc=5 · https://news.google.com/rss/articles/CBMi8AFBVV95cUxPOVc2RGVycUtTRUZIMENkR2ExRVhsRXpvakpJRi1ScVR6T241T2paSk9keTBpci05MGZXNUhNX2VJVEgtQVNFZllJZjA5UlR2Ymc1MFV3ZWhkWnBOT0V3elhrT24xeFc0bnNtd0owLXozdmc5c25mdGZ6c0NldzZLV0dvb3dPZW1zb0xtZ1BZWGpnZHVfeEY1V1M5bHI5Y3ZrZ1hzQUZ1ZEhudnRFbzRZWE9RazFLZlVGUGhIVFhVNkIzcmFWQlNaQWJCZXdNRXBlNE15TE9Ld053U3lnWDNVV19aRktQUE5QN3htczUzMXM?oc=5</div></article>
+
+
+<h2>Tracking updates since 2026-11-27</h2>
+<div class="tbl"><table>
+<tr><th>Date</th><th>Ticker</th><th>Event</th><th>R</th><th>Return</th><th>Note</th></tr>
+<tr><td>2026-11-30</td><td><b>ABBV</b></td><td>Time stop</td><td>-0.12R</td><td>-0.6%</td><td>20-day time stop</td></tr>
+<tr><td>2026-11-30</td><td><b>ABNB</b></td><td>Triggered (entry filled)</td><td>-0.11R</td><td>-</td><td>filled at $179.50</td></tr>
+<tr><td>2026-11-30</td><td><b>ARHS</b></td><td>Triggered (entry filled)</td><td>-0.60R</td><td>-</td><td>filled at $13.60</td></tr>
+<tr><td>2026-11-30</td><td><b>CERT</b></td><td>Triggered (entry filled)</td><td>+0.03R</td><td>-</td><td>filled at $11.01</td></tr>
+<tr><td>2026-11-30</td><td><b>ECPG</b></td><td>Triggered (entry filled)</td><td>-0.34R</td><td>-</td><td>filled at $104.24</td></tr>
+<tr><td>2026-11-30</td><td><b>EXEL</b></td><td>Triggered (entry filled)</td><td>-0.21R</td><td>-</td><td>filled at $68.12</td></tr>
+<tr><td>2026-11-30</td><td><b>HNGE</b></td><td>Triggered (entry filled)</td><td>-0.40R</td><td>-</td><td>filled at $112.00</td></tr>
+<tr><td>2026-11-30</td><td><b>LTH</b></td><td>Triggered (entry filled)</td><td>-0.12R</td><td>-</td><td>filled at $49.08</td></tr>
+<tr><td>2026-11-30</td><td><b>MTD</b></td><td>Triggered (entry filled)</td><td>+0.09R</td><td>-</td><td>filled at $1,696.47</td></tr>
+<tr><td>2026-11-30</td><td><b>SBH</b></td><td>Triggered (entry filled)</td><td>-0.06R</td><td>-</td><td>filled at $18.39</td></tr>
+<tr><td>2026-11-30</td><td><b>SIRI</b></td><td>Time stop</td><td>+2.48R</td><td>+10.9%</td><td>20-day time stop</td></tr>
+<tr><td>2026-11-30</td><td><b>SN</b></td><td>Time stop</td><td>+1.43R</td><td>+12.2%</td><td>20-day time stop</td></tr>
+<tr><td>2026-11-30</td><td><b>SWK</b></td><td>Triggered (entry filled)</td><td>-0.27R</td><td>-</td><td>filled at $111.86</td></tr>
+<tr><td>2026-11-30</td><td><b>VCTR</b></td><td>Triggered (entry filled)</td><td>+0.13R</td><td>-</td><td>filled at $120.07</td></tr>
+<tr><td>2026-11-30</td><td><b>VSXY</b></td><td>Triggered (entry filled)</td><td>+1.02R</td><td>-</td><td>filled at $96.03</td></tr>
+</table></div>
+
+<h2>Open recommendations (102)</h2>
+<div class="tbl"><table>
+<tr><th>Ticker</th><th>Signal</th><th>Status</th><th>Entry</th><th>Stop</th><th>Target</th><th>Current R</th><th>Valid until</th><th>Note</th></tr>
+<tr><td><b>ROKU</b></td><td>2026-10-15</td><td>open</td><td>$155.13</td><td>$149.84</td><td>$165.70</td><td>+0.03R</td><td>2026-10-22</td><td></td></tr>
+<tr><td><b>PGNY</b></td><td>2026-10-30</td><td>open</td><td>$29.22</td><td>$27.46</td><td>$32.74</td><td>+3.09R</td><td>2026-11-06</td><td>still valid from 2026-10-30 (repeat signal 2026-11-02)</td></tr>
+<tr><td><b>PPG</b></td><td>2026-11-02</td><td>open</td><td>$125.44</td><td>$115.17</td><td>$145.98</td><td>-0.13R</td><td>2026-11-09</td><td></td></tr>
+<tr><td><b>TBBB</b></td><td>2026-11-02</td><td>open</td><td>$57.30</td><td>$55.28</td><td>$61.36</td><td>+2.01R</td><td>2026-11-09</td><td></td></tr>
+<tr><td><b>AN</b></td><td>2026-11-04</td><td>open</td><td>$186.00</td><td>$169.57</td><td>$218.87</td><td>-0.34R</td><td>2026-11-11</td><td></td></tr>
+<tr><td><b>MCK</b></td><td>2026-11-04</td><td>open</td><td>$1,073.95</td><td>$951.40</td><td>$1,319.05</td><td>-0.08R</td><td>2026-11-11</td><td>still valid from 2026-11-04 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>UPBD</b></td><td>2026-11-04</td><td>open</td><td>$24.30</td><td>$22.08</td><td>$28.74</td><td>+1.68R</td><td>2026-11-11</td><td></td></tr>
+<tr><td><b>ETON</b></td><td>2026-11-06</td><td>open</td><td>$58.59</td><td>$52.41</td><td>$70.96</td><td>+1.05R</td><td>2026-11-13</td><td></td></tr>
+<tr><td><b>ADP</b></td><td>2026-11-11</td><td>open</td><td>$306.65</td><td>$294.60</td><td>$330.74</td><td>+0.34R</td><td>2026-11-18</td><td>still valid from 2026-11-11 (repeat signal 2026-11-12, 2026-11-24, 2026-11-25)</td></tr>
+<tr><td><b>ALRM</b></td><td>2026-11-11</td><td>open</td><td>$66.73</td><td>$63.44</td><td>$73.31</td><td>-0.20R</td><td>2026-11-18</td><td>still valid from 2026-11-11 (repeat signal 2026-11-17, 2026-11-27)</td></tr>
+<tr><td><b>BOX</b></td><td>2026-11-11</td><td>open</td><td>$43.58</td><td>$40.78</td><td>$49.18</td><td>+0.19R</td><td>2026-11-18</td><td>still valid from 2026-11-11 (repeat signal 2026-11-12, 2026-11-23)</td></tr>
+<tr><td><b>COR</b></td><td>2026-11-13</td><td>open</td><td>$359.39</td><td>$331.66</td><td>$414.85</td><td>-0.51R</td><td>2026-11-20</td><td>still valid from 2026-11-13 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>CRAI</b></td><td>2026-11-13</td><td>open</td><td>$205.81</td><td>$193.63</td><td>$230.17</td><td>+1.76R</td><td>2026-11-20</td><td>still valid from 2026-11-13 (repeat signal 2026-11-16)</td></tr>
+<tr><td><b>JOYY</b></td><td>2026-11-13</td><td>open</td><td>$80.88</td><td>$71.76</td><td>$99.12</td><td>-0.41R</td><td>2026-11-20</td><td></td></tr>
+<tr><td><b>CBRL</b></td><td>2026-11-16</td><td>open</td><td>$68.59</td><td>$63.16</td><td>$79.45</td><td>+1.30R</td><td>2026-11-23</td><td>still valid from 2026-11-16 (repeat signal 2026-11-17)</td></tr>
+<tr><td><b>DLTR</b></td><td>2026-11-17</td><td>open</td><td>$142.18</td><td>$130.23</td><td>$166.08</td><td>+0.42R</td><td>2026-11-24</td><td>still valid from 2026-11-17 (repeat signal 2026-11-18)</td></tr>
+<tr><td><b>AVPT</b></td><td>2026-11-18</td><td>open</td><td>$16.61</td><td>$15.56</td><td>$18.72</td><td>+0.99R</td><td>2026-11-25</td><td>still valid from 2026-11-18 (repeat signal 2026-11-19, 2026-11-24)</td></tr>
+<tr><td><b>BAX</b></td><td>2026-11-18</td><td>open</td><td>$26.46</td><td>$24.65</td><td>$30.07</td><td>+0.09R</td><td>2026-11-25</td><td>still valid from 2026-11-18 (repeat signal 2026-11-23, 2026-11-24)</td></tr>
+<tr><td><b>LRN</b></td><td>2026-11-18</td><td>open</td><td>$79.10</td><td>$73.25</td><td>$90.79</td><td>-0.24R</td><td>2026-11-25</td><td></td></tr>
+<tr><td><b>RYAN</b></td><td>2026-11-18</td><td>open</td><td>$48.72</td><td>$45.51</td><td>$55.13</td><td>+0.20R</td><td>2026-11-25</td><td>still valid from 2026-11-18 (repeat signal 2026-11-24, 2026-11-25)</td></tr>
+<tr><td><b>UFPT</b></td><td>2026-11-18</td><td>open</td><td>$308.09</td><td>$287.09</td><td>$350.08</td><td>+0.05R</td><td>2026-11-25</td><td>still valid from 2026-11-18 (repeat signal 2026-11-23, 2026-11-24, 2026-11-27)</td></tr>
+<tr><td><b>ADUS</b></td><td>2026-11-20</td><td>open</td><td>$123.29</td><td>$117.69</td><td>$134.49</td><td>-0.21R</td><td>2026-11-30</td><td>still valid from 2026-11-20 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>BRO</b></td><td>2026-11-20</td><td>open</td><td>$75.14</td><td>$69.77</td><td>$85.87</td><td>+0.28R</td><td>2026-11-30</td><td>still valid from 2026-11-20 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>HURN</b></td><td>2026-11-20</td><td>open</td><td>$175.31</td><td>$157.43</td><td>$211.07</td><td>+0.05R</td><td>2026-11-30</td><td>still valid from 2026-11-20 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>KNSL</b></td><td>2026-11-20</td><td>open</td><td>$404.20</td><td>$372.15</td><td>$468.31</td><td>+0.15R</td><td>2026-11-30</td><td></td></tr>
+<tr><td><b>ACHC</b></td><td>2026-11-23</td><td>open</td><td>$35.82</td><td>$33.56</td><td>$40.33</td><td>-0.27R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>AMGN</b></td><td>2026-11-23</td><td>open</td><td>$452.53</td><td>$433.21</td><td>$491.16</td><td>+0.70R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>AMPL</b></td><td>2026-11-23</td><td>open</td><td>$17.16</td><td>$15.52</td><td>$20.44</td><td>+0.20R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>ARHS</b></td><td>2026-11-23</td><td>open</td><td>$13.60</td><td>$12.58</td><td>$15.64</td><td>-0.60R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>BIIB</b></td><td>2026-11-23</td><td>open</td><td>$259.80</td><td>$242.83</td><td>$293.75</td><td>+0.03R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>CDNA</b></td><td>2026-11-23</td><td>open</td><td>$75.99</td><td>$68.74</td><td>$90.49</td><td>+0.38R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>CON</b></td><td>2026-11-23</td><td>open</td><td>$43.44</td><td>$40.69</td><td>$48.94</td><td>-0.17R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>CRL</b></td><td>2026-11-23</td><td>open</td><td>$341.38</td><td>$308.83</td><td>$406.49</td><td>+0.15R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>EXLS</b></td><td>2026-11-23</td><td>open</td><td>$43.29</td><td>$40.87</td><td>$48.13</td><td>+0.50R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>FIGS</b></td><td>2026-11-23</td><td>open</td><td>$21.05</td><td>$19.31</td><td>$24.53</td><td>+0.95R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>GDYN</b></td><td>2026-11-23</td><td>open</td><td>$13.49</td><td>$12.39</td><td>$15.68</td><td>+0.88R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>GMAB</b></td><td>2026-11-23</td><td>open</td><td>$53.42</td><td>$50.04</td><td>$60.18</td><td>+1.20R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>HNGE</b></td><td>2026-11-23</td><td>open</td><td>$111.41</td><td>$102.45</td><td>$129.33</td><td>-0.40R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>HOG</b></td><td>2026-11-23</td><td>open</td><td>$33.75</td><td>$31.68</td><td>$37.90</td><td>+0.08R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>KNSA</b></td><td>2026-11-23</td><td>open</td><td>$99.98</td><td>$92.26</td><td>$115.42</td><td>+0.27R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>LH</b></td><td>2026-11-23</td><td>open</td><td>$374.57</td><td>$362.19</td><td>$399.32</td><td>-0.36R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>ONC</b></td><td>2026-11-23</td><td>open</td><td>$404.34</td><td>$383.66</td><td>$445.71</td><td>+1.23R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24, 2026-11-27, 2026-11-30)</td></tr>
+<tr><td><b>SWK</b></td><td>2026-11-23</td><td>open</td><td>$111.86</td><td>$105.00</td><td>$125.58</td><td>-0.27R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>THC</b></td><td>2026-11-23</td><td>open</td><td>$273.55</td><td>$258.18</td><td>$304.30</td><td>+0.51R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24, 2026-11-25, 2026-11-27)</td></tr>
+<tr><td><b>TREX</b></td><td>2026-11-23</td><td>open</td><td>$52.24</td><td>$49.32</td><td>$58.09</td><td>+0.46R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>U</b></td><td>2026-11-23</td><td>open</td><td>$48.16</td><td>$44.21</td><td>$56.06</td><td>+0.79R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>V</b></td><td>2026-11-23</td><td>open</td><td>$411.41</td><td>$399.72</td><td>$434.79</td><td>+1.45R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-25, 2026-11-27)</td></tr>
+<tr><td><b>ACN</b></td><td>2026-11-24</td><td>open</td><td>$234.42</td><td>$215.23</td><td>$272.79</td><td>+0.18R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>AJG</b></td><td>2026-11-24</td><td>open</td><td>$287.34</td><td>$273.93</td><td>$314.17</td><td>-0.01R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>ALNY</b></td><td>2026-11-24</td><td>open</td><td>$166.13</td><td>$148.88</td><td>$200.63</td><td>-0.21R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>BLKB</b></td><td>2026-11-24</td><td>open</td><td>$52.21</td><td>$48.22</td><td>$60.19</td><td>+0.01R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>BMI</b></td><td>2026-11-24</td><td>open</td><td>$167.33</td><td>$150.44</td><td>$201.12</td><td>-0.15R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>BSY</b></td><td>2026-11-24</td><td>open</td><td>$43.15</td><td>$40.75</td><td>$47.96</td><td>-0.55R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>CAH</b></td><td>2026-11-24</td><td>open</td><td>$280.35</td><td>$263.21</td><td>$314.64</td><td>+0.01R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>CTAS</b></td><td>2026-11-24</td><td>open</td><td>$227.30</td><td>$216.25</td><td>$249.41</td><td>-0.16R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>DSGX</b></td><td>2026-11-24</td><td>open</td><td>$92.36</td><td>$88.73</td><td>$99.61</td><td>-0.32R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>EXEL</b></td><td>2026-11-24</td><td>open</td><td>$68.12</td><td>$64.21</td><td>$75.93</td><td>-0.21R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>FDS</b></td><td>2026-11-24</td><td>open</td><td>$321.78</td><td>$306.38</td><td>$352.58</td><td>-0.07R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>FLG</b></td><td>2026-11-24</td><td>open</td><td>$10.43</td><td>$9.92</td><td>$11.45</td><td>+0.10R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>G</b></td><td>2026-11-24</td><td>open</td><td>$43.09</td><td>$40.37</td><td>$48.53</td><td>+0.72R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>INTA</b></td><td>2026-11-24</td><td>open</td><td>$45.32</td><td>$40.35</td><td>$55.25</td><td>-0.00R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>MGNI</b></td><td>2026-11-24</td><td>open</td><td>$27.25</td><td>$24.34</td><td>$33.08</td><td>+0.13R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>PCTY</b></td><td>2026-11-24</td><td>open</td><td>$178.60</td><td>$170.19</td><td>$195.43</td><td>-0.01R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>REGN</b></td><td>2026-11-24</td><td>open</td><td>$988.15</td><td>$883.86</td><td>$1,196.73</td><td>-0.19R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>RHI</b></td><td>2026-11-24</td><td>open</td><td>$40.24</td><td>$36.83</td><td>$47.05</td><td>-0.80R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>ROP</b></td><td>2026-11-24</td><td>open</td><td>$476.69</td><td>$452.55</td><td>$524.96</td><td>+0.08R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>SAIC</b></td><td>2026-11-24</td><td>open</td><td>$147.82</td><td>$140.27</td><td>$162.92</td><td>-0.10R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25, 2026-11-27)</td></tr>
+<tr><td><b>THG</b></td><td>2026-11-24</td><td>open</td><td>$247.95</td><td>$239.49</td><td>$264.88</td><td>-0.16R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>TJX</b></td><td>2026-11-24</td><td>open</td><td>$144.68</td><td>$133.59</td><td>$166.87</td><td>-0.55R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>TOST</b></td><td>2026-11-24</td><td>open</td><td>$34.27</td><td>$31.23</td><td>$40.36</td><td>-0.01R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>TRV</b></td><td>2026-11-24</td><td>open</td><td>$402.38</td><td>$384.77</td><td>$437.61</td><td>+0.05R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>TYL</b></td><td>2026-11-24</td><td>open</td><td>$421.94</td><td>$397.57</td><td>$470.68</td><td>-0.29R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>WTW</b></td><td>2026-11-24</td><td>open</td><td>$347.42</td><td>$324.24</td><td>$393.78</td><td>+0.36R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>AGYS</b></td><td>2026-11-25</td><td>open</td><td>$119.97</td><td>$109.26</td><td>$141.38</td><td>-0.12R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>BBT</b></td><td>2026-11-25</td><td>open</td><td>$30.64</td><td>$29.29</td><td>$33.34</td><td>-0.16R</td><td>2026-12-03</td><td></td></tr>
+<tr><td><b>CDW</b></td><td>2026-11-25</td><td>open</td><td>$175.61</td><td>$159.21</td><td>$208.40</td><td>-0.41R</td><td>2026-12-03</td><td></td></tr>
+<tr><td><b>EXPD</b></td><td>2026-11-25</td><td>open</td><td>$199.47</td><td>$183.68</td><td>$231.06</td><td>-0.03R</td><td>2026-12-03</td><td></td></tr>
+<tr><td><b>LNG</b></td><td>2026-11-25</td><td>open</td><td>$302.88</td><td>$272.72</td><td>$363.19</td><td>+0.20R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>PRGO</b></td><td>2026-11-25</td><td>open</td><td>$16.31</td><td>$15.46</td><td>$18.01</td><td>-0.29R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>QTWO</b></td><td>2026-11-25</td><td>open</td><td>$70.92</td><td>$65.43</td><td>$81.89</td><td>-0.37R</td><td>2026-12-03</td><td></td></tr>
+<tr><td><b>RRC</b></td><td>2026-11-25</td><td>open</td><td>$50.95</td><td>$47.28</td><td>$58.29</td><td>+0.01R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>TTEK</b></td><td>2026-11-25</td><td>open</td><td>$38.36</td><td>$36.42</td><td>$42.24</td><td>-0.81R</td><td>2026-12-03</td><td></td></tr>
+<tr><td><b>USFD</b></td><td>2026-11-25</td><td>open</td><td>$111.92</td><td>$104.72</td><td>$126.33</td><td>-0.00R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>ABNB</b></td><td>2026-11-27</td><td>open</td><td>$179.50</td><td>$165.33</td><td>$207.85</td><td>-0.11R</td><td>2026-12-04</td><td></td></tr>
+<tr><td><b>CERT</b></td><td>2026-11-27</td><td>open</td><td>$11.01</td><td>$10.30</td><td>$12.42</td><td>+0.03R</td><td>2026-12-04</td><td>still valid from 2026-11-27 (repeat signal 2026-11-30)</td></tr>
+<tr><td><b>ECPG</b></td><td>2026-11-27</td><td>open</td><td>$104.09</td><td>$97.16</td><td>$117.96</td><td>-0.34R</td><td>2026-12-04</td><td></td></tr>
+<tr><td><b>LTH</b></td><td>2026-11-27</td><td>open</td><td>$48.70</td><td>$44.10</td><td>$57.92</td><td>-0.12R</td><td>2026-12-04</td><td></td></tr>
+<tr><td><b>MTD</b></td><td>2026-11-27</td><td>open</td><td>$1,688.19</td><td>$1,630.44</td><td>$1,803.69</td><td>+0.09R</td><td>2026-12-04</td><td>still valid from 2026-11-27 (repeat signal 2026-11-30)</td></tr>
+<tr><td><b>SBH</b></td><td>2026-11-27</td><td>open</td><td>$18.34</td><td>$17.48</td><td>$20.06</td><td>-0.06R</td><td>2026-12-04</td><td>still valid from 2026-11-27 (repeat signal 2026-11-30)</td></tr>
+<tr><td><b>VCTR</b></td><td>2026-11-27</td><td>open</td><td>$119.92</td><td>$109.09</td><td>$141.59</td><td>+0.13R</td><td>2026-12-04</td><td>still valid from 2026-11-27 (repeat signal 2026-11-30)</td></tr>
+<tr><td><b>VSXY</b></td><td>2026-11-27</td><td>open</td><td>$94.75</td><td>$87.93</td><td>$108.37</td><td>+1.02R</td><td>2026-12-04</td><td></td></tr>
+<tr><td><b>J</b></td><td>2026-11-23</td><td>pending</td><td>$158.57</td><td>$144.01</td><td>$187.69</td><td>-</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>DFIN</b></td><td>2026-11-24</td><td>pending</td><td>$67.48</td><td>$62.71</td><td>$77.01</td><td>-</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>MANH</b></td><td>2026-11-24</td><td>pending</td><td>$255.35</td><td>$241.93</td><td>$282.18</td><td>-</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>MORN</b></td><td>2026-11-24</td><td>pending</td><td>$242.09</td><td>$229.62</td><td>$267.03</td><td>-</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>ALLE</b></td><td>2026-11-25</td><td>pending</td><td>$193.71</td><td>$182.82</td><td>$215.49</td><td>-</td><td>2026-12-03</td><td></td></tr>
+<tr><td><b>HRB</b></td><td>2026-11-25</td><td>pending</td><td>$48.15</td><td>$44.58</td><td>$55.29</td><td>-</td><td>2026-12-03</td><td></td></tr>
+<tr><td><b>ATEC</b></td><td>2026-11-27</td><td>pending</td><td>$7.38</td><td>$6.66</td><td>$8.82</td><td>-</td><td>2026-12-04</td><td></td></tr>
+<tr><td><b>CACC</b></td><td>2026-11-27</td><td>pending</td><td>$503.48</td><td>$467.79</td><td>$574.85</td><td>-</td><td>2026-12-04</td><td></td></tr>
+<tr><td><b>CCK</b></td><td>2026-11-27</td><td>pending</td><td>$125.41</td><td>$116.03</td><td>$144.16</td><td>-</td><td>2026-12-04</td><td></td></tr>
+<tr><td><b>GEHC</b></td><td>2026-11-27</td><td>pending</td><td>$84.63</td><td>$80.10</td><td>$93.70</td><td>-</td><td>2026-12-04</td><td></td></tr>
+<tr><td><b>USPH</b></td><td>2026-11-27</td><td>pending</td><td>$101.77</td><td>$92.92</td><td>$119.47</td><td>-</td><td>2026-12-04</td><td></td></tr>
+</table></div>
+
+<h2>Statistics (live)</h2>
+<p>272 recommendations tracked: 91 open, 21 pending, 127 closed, 33 expired unfilled. Closed-trade averages vs SPY +0.6%, vs sector ETF -1.0%.</p>
+<h3>By module vs baseline</h3>
+<div class="tbl"><table>
+<tr><th>Module</th><th>Closed</th><th>Win</th><th>Avg R</th><th>Expect.</th><th>PF</th><th>vs SPY</th><th>Baseline R</th><th>Edge (R)</th><th></th></tr>
+<tr><td>All modules</td><td>127</td><td>29%</td><td>-0.37R</td><td>-0.37R</td><td>0.53</td><td>+0.6%</td><td>-0.04R</td><td>-0.32R</td><td class="wrap"></td></tr>
+<tr><td>base breakout</td><td>20</td><td>30%</td><td>-0.28R</td><td>-0.28R</td><td>0.62</td><td>+1.3%</td><td>+0.20R</td><td>-0.47R</td><td class="wrap">not enough data yet (20/30 closed)</td></tr>
+<tr><td>earnings gap drift</td><td>3</td><td>0%</td><td>-1.05R</td><td>-1.05R</td><td>0.00</td><td>-1.8%</td><td>-1.02R</td><td>-0.03R</td><td class="wrap">not enough data yet (3/30 closed)</td></tr>
+<tr><td>insider cluster</td><td>5</td><td>20%</td><td>-0.70R</td><td>-0.70R</td><td>0.17</td><td>-4.8%</td><td>-0.24R</td><td>-0.46R</td><td class="wrap">not enough data yet (5/30 closed)</td></tr>
+<tr><td>momentum pullback</td><td>99</td><td>30%</td><td>-0.35R</td><td>-0.35R</td><td>0.55</td><td>+0.8%</td><td>-0.00R</td><td>-0.34R</td><td class="wrap"></td></tr>
+</table></div>
+<h3>By rank bucket</h3>
+<div class="tbl"><table>
+<tr><th>Rank</th><th>Closed</th><th>Win</th><th>Avg R</th><th>Expect.</th><th>vs SPY</th><th>Baseline R</th></tr>
+<tr><td>1-10</td><td>115</td><td>30%</td><td>-0.35R</td><td>-0.35R</td><td>+0.8%</td><td>-0.02R</td></tr>
+<tr><td>11-20</td><td>12</td><td>25%</td><td>-0.47R</td><td>-0.47R</td><td>-1.4%</td><td>+0.20R</td></tr>
+</table></div>
+<p class="src">Modules need 30 closed live results before their record is shown as meaningful.</p>
+
+<footer>Research tool, not financial advice. All candidates are tracked, including ones not shown.</footer>
+</main>
+</body>
+</html>

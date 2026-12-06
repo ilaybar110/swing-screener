@@ -1,0 +1,2 @@
+rec_id,final_status,entry_date,entry_fill,exit_date,avg_exit_price,exit_reason,r_multiple,pct_return,days_held,mae_r,mfe_r,spy_return,sector_etf_return,excess_vs_spy,excess_vs_sector
+2026-12-01_MTDR,stopped,2026-12-02,51.65,2026-12-04,48.1557,stop,-1.0147812151217697,-0.06865343659244905,2,-1.0,0.18029327169873144,-0.013374883059719345,-0.011626106217231258,-0.0552785535327297,-0.05702733037521779

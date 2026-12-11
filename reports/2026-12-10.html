@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Swing Screener - 2026-12-10</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--fg:#1b1f24;--mut:#5b6572;--line:#dfe3e8;--acc:#1f6feb;--good:#1a7f37;--warn:#9a6700;--bad:#cf222e;--badbg:#ffebe9;--warnbg:#fff8c5;--goodbg:#dafbe1}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--line:#30363d;--acc:#58a6ff;--good:#3fb950;--warn:#d29922;--bad:#f85149;--badbg:#3d1418;--warnbg:#3a2d0a;--goodbg:#10301b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:12px}
+h1{font-size:1.3rem;margin:.2rem 0 .6rem}h2{font-size:1.1rem;margin:1.6rem 0 .5rem}h3{margin:0;font-size:1.15rem}
+.banner{border-radius:8px;padding:10px 12px;margin:8px 0;border:1px solid var(--line);background:var(--card)}
+.banner.Favorable{background:var(--goodbg);border-color:var(--good)}.banner.Caution{background:var(--warnbg);border-color:var(--warn)}.banner.Unfavorable{background:var(--badbg);border-color:var(--bad)}
+.note{background:var(--warnbg);border:1px solid var(--warn);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:.9rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}
+.head{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline;justify-content:space-between}
+.co{color:var(--mut);font-size:.9rem}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:.78rem;color:var(--mut);margin:2px 4px 2px 0}
+.chip.pass,.chip.pass_partial{color:var(--good);border-color:var(--good)}.chip.fail{color:var(--bad);border-color:var(--bad)}.chip.unknown{color:var(--warn);border-color:var(--warn)}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}
+.lv{background:var(--bg);border-radius:8px;padding:6px 8px}.lv b{display:block;font-size:1.05rem}.lv span{color:var(--mut);font-size:.78rem;text-transform:uppercase}
+dl{margin:6px 0;display:grid;grid-template-columns:max-content 1fr;gap:3px 12px}dt{color:var(--mut)}dd{margin:0}
+.warn{color:var(--warn);font-weight:600}
+.flags{background:var(--badbg);border:1px solid var(--bad);border-radius:8px;padding:6px 12px;margin:8px 0}.flags b{color:var(--bad)}
+ul{margin:.3rem 0;padding-left:1.2rem}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.88rem}th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);white-space:nowrap}th{color:var(--mut);font-weight:600}
+td.wrap{white-space:normal}
+.src{font-size:.78rem;color:var(--mut);word-break:break-all}
+footer{color:var(--mut);font-size:.82rem;margin:2rem 0 1rem;border-top:1px solid var(--line);padding-top:10px}
+</style>
+</head>
+<body>
+<main>
+<h1>Swing Screener - 2026-12-10</h1>
+<div class="banner Unfavorable"><b>Market regime: Unfavorable</b><br>SPY $703.50 is below its 200-day average ($735.26); 39% of the universe is above its 50-day average.<br><b>No new recommendations today.</b> Candidates are still tracked; the table is suppressed in an Unfavorable regime.</div>
+
+<h2>New recommendations (0)</h2>
+<p>No new recommendations (Unfavorable regime).</p>
+
+
+<h2>Tracking updates since 2026-12-09</h2>
+<div class="tbl"><table>
+<tr><th>Date</th><th>Ticker</th><th>Event</th><th>R</th><th>Return</th><th>Note</th></tr>
+<tr><td>2026-12-10</td><td><b>ALLE</b></td><td>Stopped out</td><td>-1.15R</td><td>-5.9%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>ATEC</b></td><td>Stopped out</td><td>-1.01R</td><td>-9.8%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>AXTA</b></td><td>Expired (never triggered)</td><td>-</td><td>-</td><td>setup broke before entry</td></tr>
+<tr><td>2026-12-10</td><td><b>BSY</b></td><td>Stopped out</td><td>-1.02R</td><td>-5.7%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>CERT</b></td><td>Stopped out</td><td>-1.02R</td><td>-6.5%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>CRBG</b></td><td>Stopped out</td><td>-1.02R</td><td>-10.5%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>ERIE</b></td><td>Stopped out</td><td>-1.17R</td><td>-6.1%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>MMSI</b></td><td>Stopped out</td><td>-1.09R</td><td>-6.5%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>MRSH</b></td><td>Expired (never triggered)</td><td>-</td><td>-</td><td>setup broke before entry</td></tr>
+<tr><td>2026-12-10</td><td><b>PRGO</b></td><td>Stopped out</td><td>-1.01R</td><td>-10.2%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>SWK</b></td><td>Stopped out</td><td>-1.02R</td><td>-6.2%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>TGT</b></td><td>Stopped out</td><td>-1.23R</td><td>-6.1%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>TJX</b></td><td>Stopped out</td><td>-1.01R</td><td>-7.8%</td><td>stop</td></tr>
+<tr><td>2026-12-10</td><td><b>WWW</b></td><td>Expired (never triggered)</td><td>-</td><td>-</td><td>setup broke before entry</td></tr>
+</table></div>
+
+<h2>Open recommendations (109)</h2>
+<div class="tbl"><table>
+<tr><th>Ticker</th><th>Signal</th><th>Status</th><th>Entry</th><th>Stop</th><th>Target</th><th>Current R</th><th>Valid until</th><th>Note</th></tr>
+<tr><td><b>ROKU</b></td><td>2026-10-15</td><td>open</td><td>$155.13</td><td>$149.84</td><td>$165.70</td><td>-0.00R</td><td>2026-10-22</td><td></td></tr>
+<tr><td><b>ADP</b></td><td>2026-11-11</td><td>open</td><td>$306.65</td><td>$294.60</td><td>$330.74</td><td>+0.44R</td><td>2026-11-18</td><td>still valid from 2026-11-11 (repeat signal 2026-11-12, 2026-11-24, 2026-11-25)</td></tr>
+<tr><td><b>ALRM</b></td><td>2026-11-11</td><td>open</td><td>$66.73</td><td>$63.44</td><td>$73.31</td><td>+0.07R</td><td>2026-11-18</td><td>still valid from 2026-11-11 (repeat signal 2026-11-17, 2026-11-27, 2026-12-01, 2026-12-04)</td></tr>
+<tr><td><b>BOX</b></td><td>2026-11-11</td><td>open</td><td>$43.58</td><td>$40.78</td><td>$49.18</td><td>+1.59R</td><td>2026-11-18</td><td>still valid from 2026-11-11 (repeat signal 2026-11-12, 2026-11-23)</td></tr>
+<tr><td><b>COR</b></td><td>2026-11-13</td><td>open</td><td>$359.39</td><td>$331.66</td><td>$414.85</td><td>-0.15R</td><td>2026-11-20</td><td>still valid from 2026-11-13 (repeat signal 2026-11-24, 2026-12-04)</td></tr>
+<tr><td><b>CRAI</b></td><td>2026-11-13</td><td>open</td><td>$205.81</td><td>$193.63</td><td>$230.17</td><td>+1.92R</td><td>2026-11-20</td><td>still valid from 2026-11-13 (repeat signal 2026-11-16)</td></tr>
+<tr><td><b>JOYY</b></td><td>2026-11-13</td><td>open</td><td>$80.88</td><td>$71.76</td><td>$99.12</td><td>+0.10R</td><td>2026-11-20</td><td></td></tr>
+<tr><td><b>CBRL</b></td><td>2026-11-16</td><td>open</td><td>$68.59</td><td>$63.16</td><td>$79.45</td><td>+0.03R</td><td>2026-11-23</td><td>still valid from 2026-11-16 (repeat signal 2026-11-17)</td></tr>
+<tr><td><b>DLTR</b></td><td>2026-11-17</td><td>open</td><td>$142.18</td><td>$130.23</td><td>$166.08</td><td>+0.19R</td><td>2026-11-24</td><td>still valid from 2026-11-17 (repeat signal 2026-11-18, 2026-12-03, 2026-12-04)</td></tr>
+<tr><td><b>AVPT</b></td><td>2026-11-18</td><td>open</td><td>$16.61</td><td>$15.56</td><td>$18.72</td><td>+1.34R</td><td>2026-11-25</td><td>still valid from 2026-11-18 (repeat signal 2026-11-19, 2026-11-24)</td></tr>
+<tr><td><b>BAX</b></td><td>2026-11-18</td><td>open</td><td>$26.46</td><td>$24.65</td><td>$30.07</td><td>-0.76R</td><td>2026-11-25</td><td>still valid from 2026-11-18 (repeat signal 2026-11-23, 2026-11-24)</td></tr>
+<tr><td><b>LRN</b></td><td>2026-11-18</td><td>open</td><td>$79.10</td><td>$73.25</td><td>$90.79</td><td>+0.42R</td><td>2026-11-25</td><td></td></tr>
+<tr><td><b>RYAN</b></td><td>2026-11-18</td><td>open</td><td>$48.72</td><td>$45.51</td><td>$55.13</td><td>-0.45R</td><td>2026-11-25</td><td>still valid from 2026-11-18 (repeat signal 2026-11-24, 2026-11-25)</td></tr>
+<tr><td><b>BRO</b></td><td>2026-11-20</td><td>open</td><td>$75.14</td><td>$69.77</td><td>$85.87</td><td>-0.27R</td><td>2026-11-30</td><td>still valid from 2026-11-20 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>HURN</b></td><td>2026-11-20</td><td>open</td><td>$175.31</td><td>$157.43</td><td>$211.07</td><td>+0.46R</td><td>2026-11-30</td><td>still valid from 2026-11-20 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>KNSL</b></td><td>2026-11-20</td><td>open</td><td>$404.20</td><td>$372.15</td><td>$468.31</td><td>-0.11R</td><td>2026-11-30</td><td>still valid from 2026-11-20 (repeat signal 2026-12-02, 2026-12-04)</td></tr>
+<tr><td><b>AMGN</b></td><td>2026-11-23</td><td>open</td><td>$452.53</td><td>$433.21</td><td>$491.16</td><td>+0.97R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24, 2026-12-02)</td></tr>
+<tr><td><b>AMPL</b></td><td>2026-11-23</td><td>open</td><td>$17.16</td><td>$15.52</td><td>$20.44</td><td>+1.41R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>BIIB</b></td><td>2026-11-23</td><td>open</td><td>$259.80</td><td>$242.83</td><td>$293.75</td><td>+2.19R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>CDNA</b></td><td>2026-11-23</td><td>open</td><td>$75.99</td><td>$68.74</td><td>$90.49</td><td>+0.40R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>CON</b></td><td>2026-11-23</td><td>open</td><td>$43.44</td><td>$40.69</td><td>$48.94</td><td>+0.15R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-27, 2026-12-02, 2026-12-04)</td></tr>
+<tr><td><b>CRL</b></td><td>2026-11-23</td><td>open</td><td>$341.38</td><td>$308.83</td><td>$406.49</td><td>-0.43R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>EXLS</b></td><td>2026-11-23</td><td>open</td><td>$43.29</td><td>$40.87</td><td>$48.13</td><td>+0.50R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>FIGS</b></td><td>2026-11-23</td><td>open</td><td>$21.05</td><td>$19.31</td><td>$24.53</td><td>+0.09R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>GDYN</b></td><td>2026-11-23</td><td>open</td><td>$13.49</td><td>$12.39</td><td>$15.68</td><td>+1.26R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>HNGE</b></td><td>2026-11-23</td><td>open</td><td>$111.41</td><td>$102.45</td><td>$129.33</td><td>+0.72R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>KNSA</b></td><td>2026-11-23</td><td>open</td><td>$99.98</td><td>$92.26</td><td>$115.42</td><td>+0.14R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>LH</b></td><td>2026-11-23</td><td>open</td><td>$374.57</td><td>$362.19</td><td>$399.32</td><td>+0.25R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24)</td></tr>
+<tr><td><b>ONC</b></td><td>2026-11-23</td><td>open</td><td>$404.34</td><td>$383.66</td><td>$445.71</td><td>+1.84R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24, 2026-11-27, 2026-11-30)</td></tr>
+<tr><td><b>THC</b></td><td>2026-11-23</td><td>open</td><td>$273.55</td><td>$258.18</td><td>$304.30</td><td>+0.30R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24, 2026-11-25, 2026-11-27, 2026-12-03, 2026-12-04)</td></tr>
+<tr><td><b>TREX</b></td><td>2026-11-23</td><td>open</td><td>$52.24</td><td>$49.32</td><td>$58.09</td><td>-0.29R</td><td>2026-12-01</td><td></td></tr>
+<tr><td><b>U</b></td><td>2026-11-23</td><td>open</td><td>$48.16</td><td>$44.21</td><td>$56.06</td><td>+1.54R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-24, 2026-12-09)</td></tr>
+<tr><td><b>V</b></td><td>2026-11-23</td><td>open</td><td>$411.41</td><td>$399.72</td><td>$434.79</td><td>+1.78R</td><td>2026-12-01</td><td>still valid from 2026-11-23 (repeat signal 2026-11-25, 2026-11-27, 2026-12-02)</td></tr>
+<tr><td><b>ACN</b></td><td>2026-11-24</td><td>open</td><td>$234.42</td><td>$215.23</td><td>$272.79</td><td>+0.27R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>AJG</b></td><td>2026-11-24</td><td>open</td><td>$287.34</td><td>$273.93</td><td>$314.17</td><td>-0.87R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25, 2026-12-04)</td></tr>
+<tr><td><b>ALNY</b></td><td>2026-11-24</td><td>open</td><td>$166.13</td><td>$148.88</td><td>$200.63</td><td>+0.42R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>BLKB</b></td><td>2026-11-24</td><td>open</td><td>$52.21</td><td>$48.22</td><td>$60.19</td><td>-0.42R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25)</td></tr>
+<tr><td><b>BMI</b></td><td>2026-11-24</td><td>open</td><td>$167.33</td><td>$150.44</td><td>$201.12</td><td>-0.74R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>EXEL</b></td><td>2026-11-24</td><td>open</td><td>$68.12</td><td>$64.21</td><td>$75.93</td><td>+0.08R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-27, 2026-12-04)</td></tr>
+<tr><td><b>FDS</b></td><td>2026-11-24</td><td>open</td><td>$321.78</td><td>$306.38</td><td>$352.58</td><td>-0.44R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25, 2026-12-02, 2026-12-04)</td></tr>
+<tr><td><b>G</b></td><td>2026-11-24</td><td>open</td><td>$43.09</td><td>$40.37</td><td>$48.53</td><td>+0.39R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>INTA</b></td><td>2026-11-24</td><td>open</td><td>$45.32</td><td>$40.35</td><td>$55.25</td><td>-0.31R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>MANH</b></td><td>2026-11-24</td><td>open</td><td>$255.35</td><td>$241.93</td><td>$282.18</td><td>-0.53R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-12-01, 2026-12-02)</td></tr>
+<tr><td><b>MGNI</b></td><td>2026-11-24</td><td>open</td><td>$27.25</td><td>$24.34</td><td>$33.08</td><td>+1.26R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>PCTY</b></td><td>2026-11-24</td><td>open</td><td>$178.60</td><td>$170.19</td><td>$195.43</td><td>+0.46R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25, 2026-12-02, 2026-12-04)</td></tr>
+<tr><td><b>REGN</b></td><td>2026-11-24</td><td>open</td><td>$988.15</td><td>$883.86</td><td>$1,196.73</td><td>+0.45R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>ROP</b></td><td>2026-11-24</td><td>open</td><td>$476.69</td><td>$452.55</td><td>$524.96</td><td>-0.32R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25, 2026-12-02, 2026-12-04)</td></tr>
+<tr><td><b>SAIC</b></td><td>2026-11-24</td><td>open</td><td>$147.82</td><td>$140.27</td><td>$162.92</td><td>+2.10R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25, 2026-11-27, 2026-12-02)</td></tr>
+<tr><td><b>TOST</b></td><td>2026-11-24</td><td>open</td><td>$34.27</td><td>$31.23</td><td>$40.36</td><td>-0.62R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>TRV</b></td><td>2026-11-24</td><td>open</td><td>$402.38</td><td>$384.77</td><td>$437.61</td><td>-0.68R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-11-25, 2026-12-02, 2026-12-04)</td></tr>
+<tr><td><b>TYL</b></td><td>2026-11-24</td><td>open</td><td>$421.94</td><td>$397.57</td><td>$470.68</td><td>-0.15R</td><td>2026-12-02</td><td>still valid from 2026-11-24 (repeat signal 2026-12-02, 2026-12-04)</td></tr>
+<tr><td><b>WTW</b></td><td>2026-11-24</td><td>open</td><td>$347.42</td><td>$324.24</td><td>$393.78</td><td>-0.05R</td><td>2026-12-02</td><td></td></tr>
+<tr><td><b>AGYS</b></td><td>2026-11-25</td><td>open</td><td>$119.97</td><td>$109.26</td><td>$141.38</td><td>-0.54R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>CDW</b></td><td>2026-11-25</td><td>open</td><td>$175.61</td><td>$159.21</td><td>$208.40</td><td>-0.32R</td><td>2026-12-03</td><td></td></tr>
+<tr><td><b>EXPD</b></td><td>2026-11-25</td><td>open</td><td>$199.47</td><td>$183.68</td><td>$231.06</td><td>+0.06R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-12-01)</td></tr>
+<tr><td><b>LNG</b></td><td>2026-11-25</td><td>open</td><td>$302.88</td><td>$272.72</td><td>$363.19</td><td>+0.52R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>RRC</b></td><td>2026-11-25</td><td>open</td><td>$50.95</td><td>$47.28</td><td>$58.29</td><td>-0.26R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-11-27, 2026-12-01)</td></tr>
+<tr><td><b>USFD</b></td><td>2026-11-25</td><td>open</td><td>$111.92</td><td>$104.72</td><td>$126.33</td><td>+0.04R</td><td>2026-12-03</td><td>still valid from 2026-11-25 (repeat signal 2026-11-27)</td></tr>
+<tr><td><b>ABNB</b></td><td>2026-11-27</td><td>open</td><td>$179.50</td><td>$165.33</td><td>$207.85</td><td>+0.31R</td><td>2026-12-04</td><td>still valid from 2026-11-27 (repeat signal 2026-12-07)</td></tr>
+<tr><td><b>CCK</b></td><td>2026-11-27</td><td>open</td><td>$125.41</td><td>$116.03</td><td>$144.16</td><td>-0.46R</td><td>2026-12-04</td><td>still valid from 2026-11-27 (repeat signal 2026-12-04)</td></tr>
+<tr><td><b>ECPG</b></td><td>2026-11-27</td><td>open</td><td>$104.09</td><td>$97.16</td><td>$117.96</td><td>-0.54R</td><td>2026-12-04</td><td>still valid from 2026-11-27 (repeat signal 2026-12-07)</td></tr>
+<tr><td><b>LTH</b></td><td>2026-11-27</td><td>open</td><td>$48.70</td><td>$44.10</td><td>$57.92</td><td>-0.87R</td><td>2026-12-04</td><td></td></tr>
+<tr><td><b>MTD</b></td><td>2026-11-27</td><td>open</td><td>$1,688.19</td><td>$1,630.44</td><td>$1,803.69</td><td>-0.57R</td><td>2026-12-04</td><td>still valid from 2026-11-27 (repeat signal 2026-11-30, 2026-12-04, 2026-12-08)</td></tr>
+<tr><td><b>VCTR</b></td><td>2026-11-27</td><td>open</td><td>$119.92</td><td>$109.09</td><td>$141.59</td><td>-0.02R</td><td>2026-12-04</td><td>still valid from 2026-11-27 (repeat signal 2026-11-30)</td></tr>
+<tr><td><b>CAT</b></td><td>2026-11-30</td><td>open</td><td>$582.20</td><td>$526.84</td><td>$692.91</td><td>-0.98R</td><td>2026-12-07</td><td></td></tr>
+<tr><td><b>IBTA</b></td><td>2026-11-30</td><td>open</td><td>$58.76</td><td>$52.36</td><td>$71.56</td><td>-0.39R</td><td>2026-12-07</td><td></td></tr>
+<tr><td><b>LMT</b></td><td>2026-11-30</td><td>open</td><td>$610.65</td><td>$560.36</td><td>$711.22</td><td>+0.14R</td><td>2026-12-07</td><td>still valid from 2026-11-30 (repeat signal 2026-12-03)</td></tr>
+<tr><td><b>OSW</b></td><td>2026-11-30</td><td>open</td><td>$32.43</td><td>$30.01</td><td>$37.28</td><td>-0.06R</td><td>2026-12-07</td><td>still valid from 2026-11-30 (repeat signal 2026-12-01)</td></tr>
+<tr><td><b>ULTA</b></td><td>2026-11-30</td><td>open</td><td>$655.51</td><td>$611.55</td><td>$743.43</td><td>-0.45R</td><td>2026-12-07</td><td>still valid from 2026-11-30 (repeat signal 2026-12-04)</td></tr>
+<tr><td><b>WKC</b></td><td>2026-11-30</td><td>open</td><td>$36.82</td><td>$34.41</td><td>$41.65</td><td>-0.59R</td><td>2026-12-07</td><td>still valid from 2026-11-30 (repeat signal 2026-12-03, 2026-12-04)</td></tr>
+<tr><td><b>APA</b></td><td>2026-12-01</td><td>open</td><td>$48.50</td><td>$42.74</td><td>$60.02</td><td>-0.86R</td><td>2026-12-08</td><td></td></tr>
+<tr><td><b>COP</b></td><td>2026-12-01</td><td>open</td><td>$142.26</td><td>$130.77</td><td>$165.25</td><td>-0.63R</td><td>2026-12-08</td><td></td></tr>
+<tr><td><b>DRH</b></td><td>2026-12-01</td><td>open</td><td>$14.86</td><td>$13.98</td><td>$16.63</td><td>-0.11R</td><td>2026-12-08</td><td></td></tr>
+<tr><td><b>J</b></td><td>2026-12-01</td><td>open</td><td>$150.34</td><td>$141.66</td><td>$167.71</td><td>-0.16R</td><td>2026-12-08</td><td>still valid from 2026-12-01 (repeat signal 2026-12-02, 2026-12-03)</td></tr>
+<tr><td><b>PYPL</b></td><td>2026-12-01</td><td>open</td><td>$59.76</td><td>$52.94</td><td>$73.41</td><td>-0.77R</td><td>2026-12-08</td><td></td></tr>
+<tr><td><b>WCC</b></td><td>2026-12-01</td><td>open</td><td>$329.45</td><td>$295.51</td><td>$397.32</td><td>-0.92R</td><td>2026-12-08</td><td></td></tr>
+<tr><td><b>A</b></td><td>2026-12-02</td><td>open</td><td>$185.75</td><td>$175.11</td><td>$207.03</td><td>-0.87R</td><td>2026-12-09</td><td>still valid from 2026-12-02 (repeat signal 2026-12-04, 2026-12-07)</td></tr>
+<tr><td><b>CCEP</b></td><td>2026-12-02</td><td>open</td><td>$119.29</td><td>$113.79</td><td>$130.28</td><td>-0.02R</td><td>2026-12-09</td><td></td></tr>
+<tr><td><b>DGX</b></td><td>2026-12-02</td><td>open</td><td>$271.19</td><td>$259.67</td><td>$294.23</td><td>-0.48R</td><td>2026-12-09</td><td></td></tr>
+<tr><td><b>DOCU</b></td><td>2026-12-02</td><td>open</td><td>$81.63</td><td>$73.82</td><td>$97.24</td><td>-0.58R</td><td>2026-12-09</td><td></td></tr>
+<tr><td><b>DOX</b></td><td>2026-12-02</td><td>open</td><td>$44.24</td><td>$41.52</td><td>$49.69</td><td>-0.30R</td><td>2026-12-09</td><td></td></tr>
+<tr><td><b>FTDR</b></td><td>2026-12-02</td><td>open</td><td>$95.30</td><td>$88.09</td><td>$109.71</td><td>-0.35R</td><td>2026-12-09</td><td>still valid from 2026-12-02 (repeat signal 2026-12-09)</td></tr>
+<tr><td><b>ICE</b></td><td>2026-12-02</td><td>open</td><td>$181.57</td><td>$168.87</td><td>$206.97</td><td>-0.05R</td><td>2026-12-09</td><td>still valid from 2026-12-02 (repeat signal 2026-12-09)</td></tr>
+<tr><td><b>MORN</b></td><td>2026-12-02</td><td>open</td><td>$241.11</td><td>$228.76</td><td>$265.82</td><td>-0.41R</td><td>2026-12-09</td><td></td></tr>
+<tr><td><b>TGTX</b></td><td>2026-12-02</td><td>open</td><td>$71.65</td><td>$63.87</td><td>$87.21</td><td>-0.54R</td><td>2026-12-09</td><td></td></tr>
+<tr><td><b>TRI</b></td><td>2026-12-02</td><td>open</td><td>$110.19</td><td>$99.59</td><td>$131.39</td><td>-0.37R</td><td>2026-12-09</td><td>still valid from 2026-12-02 (repeat signal 2026-12-04)</td></tr>
+<tr><td><b>TTEK</b></td><td>2026-12-02</td><td>open</td><td>$37.68</td><td>$36.22</td><td>$40.60</td><td>-0.59R</td><td>2026-12-09</td><td>still valid from 2026-12-02 (repeat signal 2026-12-03, 2026-12-04)</td></tr>
+<tr><td><b>JBS</b></td><td>2026-12-03</td><td>open</td><td>$12.71</td><td>$11.80</td><td>$14.54</td><td>-0.55R</td><td>2026-12-10</td><td></td></tr>
+<tr><td><b>ADUS</b></td><td>2026-12-04</td><td>open</td><td>$122.82</td><td>$116.67</td><td>$135.11</td><td>-0.58R</td><td>2026-12-11</td><td>still valid from 2026-12-04 (repeat signal 2026-12-09)</td></tr>
+<tr><td><b>BBY</b></td><td>2026-12-04</td><td>open</td><td>$106.92</td><td>$95.64</td><td>$129.49</td><td>-0.69R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>CAH</b></td><td>2026-12-04</td><td>open</td><td>$271.77</td><td>$262.36</td><td>$290.59</td><td>-0.53R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>DBX</b></td><td>2026-12-04</td><td>open</td><td>$38.30</td><td>$35.21</td><td>$44.49</td><td>-0.42R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>DG</b></td><td>2026-12-04</td><td>open</td><td>$139.25</td><td>$126.24</td><td>$165.27</td><td>-0.41R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>EHC</b></td><td>2026-12-04</td><td>open</td><td>$137.53</td><td>$130.17</td><td>$152.25</td><td>-0.73R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>JLL</b></td><td>2026-12-04</td><td>open</td><td>$374.37</td><td>$344.05</td><td>$435.00</td><td>-0.56R</td><td>2026-12-11</td><td>still valid from 2026-12-04 (repeat signal 2026-12-09)</td></tr>
+<tr><td><b>MCK</b></td><td>2026-12-04</td><td>open</td><td>$1,075.28</td><td>$1,038.29</td><td>$1,149.25</td><td>-0.11R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>PAYC</b></td><td>2026-12-04</td><td>open</td><td>$260.46</td><td>$230.01</td><td>$321.36</td><td>-0.26R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>PLMR</b></td><td>2026-12-04</td><td>open</td><td>$173.11</td><td>$162.80</td><td>$193.73</td><td>-0.55R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>RELY</b></td><td>2026-12-04</td><td>open</td><td>$24.45</td><td>$22.24</td><td>$28.87</td><td>-0.08R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>SBH</b></td><td>2026-12-04</td><td>open</td><td>$18.39</td><td>$17.17</td><td>$20.84</td><td>-0.77R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>SKWD</b></td><td>2026-12-04</td><td>open</td><td>$64.31</td><td>$61.10</td><td>$70.73</td><td>-0.56R</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>ABT</b></td><td>2026-12-07</td><td>open</td><td>$107.29</td><td>$100.10</td><td>$121.67</td><td>-0.59R</td><td>2026-12-14</td><td></td></tr>
+<tr><td><b>CBOE</b></td><td>2026-12-07</td><td>open</td><td>$383.80</td><td>$345.59</td><td>$460.22</td><td>-0.28R</td><td>2026-12-14</td><td></td></tr>
+<tr><td><b>DKNG</b></td><td>2026-12-08</td><td>open</td><td>$17.95</td><td>$16.06</td><td>$21.74</td><td>-0.75R</td><td>2026-12-15</td><td></td></tr>
+<tr><td><b>AMCR</b></td><td>2026-12-04</td><td>pending</td><td>$46.06</td><td>$42.00</td><td>$54.18</td><td>-</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>BALL</b></td><td>2026-12-04</td><td>pending</td><td>$67.93</td><td>$62.94</td><td>$77.92</td><td>-</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>CTAS</b></td><td>2026-12-04</td><td>pending</td><td>$225.81</td><td>$214.01</td><td>$249.41</td><td>-</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>MHK</b></td><td>2026-12-04</td><td>pending</td><td>$155.11</td><td>$139.82</td><td>$185.70</td><td>-</td><td>2026-12-11</td><td></td></tr>
+<tr><td><b>SAM</b></td><td>2026-12-04</td><td>pending</td><td>$221.89</td><td>$198.99</td><td>$267.69</td><td>-</td><td>2026-12-11</td><td></td></tr>
+</table></div>
+
+<h2>Statistics (live)</h2>
+<p>327 recommendations tracked: 104 open, 6 pending, 170 closed, 47 expired unfilled. Closed-trade averages vs SPY -0.5%, vs sector ETF -1.8%.</p>
+<h3>By module vs baseline</h3>
+<div class="tbl"><table>
+<tr><th>Module</th><th>Closed</th><th>Win</th><th>Avg R</th><th>Expect.</th><th>PF</th><th>vs SPY</th><th>Baseline R</th><th>Edge (R)</th><th></th></tr>
+<tr><td>All modules</td><td>170</td><td>25%</td><td>-0.45R</td><td>-0.45R</td><td>0.44</td><td>-0.5%</td><td>-0.17R</td><td>-0.28R</td><td class="wrap"></td></tr>
+<tr><td>base breakout</td><td>24</td><td>29%</td><td>-0.31R</td><td>-0.31R</td><td>0.58</td><td>+1.2%</td><td>+0.24R</td><td>-0.56R</td><td class="wrap">not enough data yet (24/30 closed)</td></tr>
+<tr><td>earnings gap drift</td><td>5</td><td>0%</td><td>-0.86R</td><td>-0.86R</td><td>0.00</td><td>-2.2%</td><td>-0.32R</td><td>-0.54R</td><td class="wrap">not enough data yet (5/30 closed)</td></tr>
+<tr><td>insider cluster</td><td>11</td><td>18%</td><td>-0.57R</td><td>-0.57R</td><td>0.31</td><td>-2.6%</td><td>-0.46R</td><td>-0.11R</td><td class="wrap">not enough data yet (11/30 closed)</td></tr>
+<tr><td>momentum pullback</td><td>130</td><td>25%</td><td>-0.46R</td><td>-0.46R</td><td>0.44</td><td>-0.6%</td><td>-0.08R</td><td>-0.38R</td><td class="wrap"></td></tr>
+</table></div>
+<h3>By rank bucket</h3>
+<div class="tbl"><table>
+<tr><th>Rank</th><th>Closed</th><th>Win</th><th>Avg R</th><th>Expect.</th><th>vs SPY</th><th>Baseline R</th></tr>
+<tr><td>1-10</td><td>144</td><td>26%</td><td>-0.41R</td><td>-0.41R</td><td>+0.2%</td><td>-0.07R</td></tr>
+<tr><td>11-20</td><td>21</td><td>19%</td><td>-0.64R</td><td>-0.64R</td><td>-3.8%</td><td>+0.06R</td></tr>
+<tr><td>21-50</td><td>5</td><td>0%</td><td>-1.03R</td><td>-1.03R</td><td>-7.5%</td><td>-0.42R</td></tr>
+</table></div>
+<p class="src">Modules need 30 closed live results before their record is shown as meaningful.</p>
+
+<footer>Research tool, not financial advice. All candidates are tracked, including ones not shown.</footer>
+</main>
+</body>
+</html>

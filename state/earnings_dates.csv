@@ -115,6 +115,7 @@ ACMR,2026-10-28,BMO,8k_2.02,2026-10-28T08:13:12
 ACMR,2026-11-04,,nasdaq_calendar,
 ACMR,2026-11-05,BMO,8k_2.02,2026-11-05T07:43:58
 ACMR,2026-11-05,,nasdaq_calendar,
+ACN,2026-12-17,BMO,8k_2.02,2026-12-17T06:41:25
 ACN,2026-12-17,BMO,nasdaq_calendar,
 ACNB,2026-10-22,,nasdaq_calendar,
 ACNB,2027-01-28,,nasdaq_calendar,
@@ -1012,6 +1013,7 @@ BATRK,2026-11-04,BMO,nasdaq_calendar,
 BAX,2026-10-29,BMO,8k_2.02,2026-10-29T07:18:09
 BAX,2026-10-29,BMO,nasdaq_calendar,
 BB,2026-12-17,AMC,nasdaq_calendar,
+BB,2026-12-18,AMC,8k_2.02,2026-12-17T17:13:48
 BBAI,2026-10-27,AMC,nasdaq_calendar,
 BBAI,2026-11-09,,nasdaq_calendar,
 BBAR,2026-11-24,AMC,nasdaq_calendar,
@@ -2270,6 +2272,7 @@ CSWC,2027-02-01,,nasdaq_calendar,
 CSX,2026-10-21,AMC,nasdaq_calendar,
 CSX,2026-10-22,AMC,8k_2.02,2026-10-21T16:01:14
 CSX,2027-01-28,,nasdaq_calendar,
+CTAS,2026-12-17,BMO,8k_2.02,2026-12-17T08:32:31
 CTAS,2026-12-17,BMO,nasdaq_calendar,
 CTBI,2026-10-21,,nasdaq_calendar,
 CTBI,2027-01-20,,nasdaq_calendar,
@@ -3214,6 +3217,7 @@ FDBC,2026-10-28,,nasdaq_calendar,
 FDBC,2027-01-27,,nasdaq_calendar,
 FDMT,2026-11-09,,nasdaq_calendar,
 FDMT,2026-11-16,,nasdaq_calendar,
+FDS,2026-12-17,BMO,8k_2.02,2026-12-17T07:05:24
 FDS,2026-12-17,BMO,nasdaq_calendar,
 FDSB,2026-11-09,,nasdaq_calendar,
 FDUS,2026-11-05,AMC,nasdaq_calendar,
@@ -3698,6 +3702,7 @@ GILT,2026-11-11,,nasdaq_calendar,
 GIPR,2026-11-13,,nasdaq_calendar,
 GIPR,2026-11-20,,nasdaq_calendar,
 GIS,2026-12-16,,nasdaq_calendar,
+GIS,2026-12-17,BMO,8k_2.02,2026-12-17T07:02:29
 GIS,2026-12-17,BMO,nasdaq_calendar,
 GITS,2026-11-11,,nasdaq_calendar,
 GITS,2026-11-18,,nasdaq_calendar,
@@ -4806,6 +4811,7 @@ KMT,2026-11-04,BMO,nasdaq_calendar,
 KMT,2027-02-03,,nasdaq_calendar,
 KMTS,2026-12-10,,nasdaq_calendar,
 KMTS,2026-12-14,AMC,nasdaq_calendar,
+KMX,2026-12-17,BMO,8k_2.02,2026-12-17T07:00:32
 KMX,2026-12-17,BMO,nasdaq_calendar,
 KN,2026-10-22,AMC,nasdaq_calendar,
 KN,2026-10-23,AMC,8k_2.02,2026-10-22T16:05:23
@@ -5761,6 +5767,7 @@ MTZ,2026-10-29,AMC,nasdaq_calendar,
 MTZ,2026-10-30,AMC,8k_2.02,2026-10-29T16:49:54
 MU,2026-12-16,,nasdaq_calendar,
 MU,2026-12-17,AMC,nasdaq_calendar,
+MU,2026-12-18,AMC,8k_2.02,2026-12-17T16:02:00
 MUFG,2026-11-13,,nasdaq_calendar,
 MUFG,2027-02-03,,nasdaq_calendar,
 MUR,2026-11-04,AMC,nasdaq_calendar,
@@ -5958,6 +5965,7 @@ NJR,2026-11-18,AMC,nasdaq_calendar,
 NJR,2026-11-19,AMC,8k_2.02,2026-11-18T17:07:34
 NJR,2027-02-01,,nasdaq_calendar,
 NKE,2026-12-17,AMC,nasdaq_calendar,
+NKE,2026-12-18,AMC,8k_2.02,2026-12-17T16:15:11
 NKLR,2026-11-13,,nasdaq_calendar,
 NKLR,2026-11-16,BMO,nasdaq_calendar,
 NKSH,2026-10-22,,nasdaq_calendar,

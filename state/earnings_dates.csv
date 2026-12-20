@@ -1672,6 +1672,7 @@ CCJ,2026-10-30,,nasdaq_calendar,
 CCK,2026-10-19,AMC,nasdaq_calendar,
 CCK,2026-10-20,AMC,8k_2.02,2026-10-19T16:08:30
 CCK,2027-02-03,,nasdaq_calendar,
+CCL,2026-12-18,BMO,8k_2.02,2026-12-18T09:16:14
 CCL,2026-12-18,BMO,nasdaq_calendar,
 CCLD,2026-11-05,,nasdaq_calendar,
 CCNE,2026-10-29,,nasdaq_calendar,
@@ -2649,6 +2650,7 @@ DQ,2026-10-27,BMO,nasdaq_calendar,
 DRH,2026-11-03,AMC,nasdaq_calendar,
 DRH,2026-11-04,AMC,8k_2.02,2026-11-03T16:07:22
 DRI,2026-12-17,,nasdaq_calendar,
+DRI,2026-12-18,BMO,8k_2.02,2026-12-18T07:04:19
 DRI,2026-12-18,BMO,nasdaq_calendar,
 DRIO,2026-11-12,BMO,nasdaq_calendar,
 DRK,2026-11-03,,nasdaq_calendar,

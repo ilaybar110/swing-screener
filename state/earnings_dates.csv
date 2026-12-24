@@ -236,6 +236,7 @@ AFJK,2026-12-01,,nasdaq_calendar,
 AFJK,2026-12-08,,nasdaq_calendar,
 AFL,2026-11-04,AMC,nasdaq_calendar,
 AFL,2026-11-05,AMC,8k_2.02,2026-11-04T16:20:48
+AFL,2026-12-23,AMC,8k_2.02,2026-12-22T16:10:42
 AFL,2027-02-03,,nasdaq_calendar,
 AFRM,2026-11-05,AMC,nasdaq_calendar,
 AFRM,2026-11-06,AMC,8k_2.02,2026-11-05T16:04:08
@@ -4722,6 +4723,7 @@ KBDC,2026-11-05,AMC,nasdaq_calendar,
 KBDC,2026-11-09,,nasdaq_calendar,
 KBH,2026-12-17,,nasdaq_calendar,
 KBH,2026-12-22,AMC,nasdaq_calendar,
+KBH,2026-12-23,AMC,8k_2.02,2026-12-22T16:15:29
 KBR,2026-10-29,AMC,8k_2.02,2026-10-28T20:14:50
 KBR,2026-10-29,BMO,nasdaq_calendar,
 KBSX,2026-11-17,,nasdaq_calendar,
@@ -6550,6 +6552,7 @@ PAYP,2026-11-03,AMC,nasdaq_calendar,
 PAYS,2026-11-09,AMC,nasdaq_calendar,
 PAYS,2026-11-11,,nasdaq_calendar,
 PAYX,2026-12-18,,nasdaq_calendar,
+PAYX,2026-12-22,BMO,8k_2.02,2026-12-22T08:35:41
 PAYX,2026-12-22,BMO,nasdaq_calendar,
 PB,2026-10-28,BMO,8k_2.02,2026-10-28T06:30:17
 PB,2026-10-28,BMO,nasdaq_calendar,
